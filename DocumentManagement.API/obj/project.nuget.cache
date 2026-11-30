@@ -1,11 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "BjnLO/jkXKk=",
+  "dgSpecHash": "AjfUN+/gjoc=",
   "success": true,
   "projectFilePath": "C:\\Users\\y.elkharmoudi.cons\\Desktop\\Yassine\\DocumentManagementSystem\\DocumentManagementSystem\\DocumentManagement.API\\DocumentManagement.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.2\\microsoft.aspnetcore.openapi.9.0.2.nupkg.sha512",
-    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\microsoft.openapi\\1.6.22\\microsoft.openapi.1.6.22.nupkg.sha512",
+    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\swashbuckle.aspnetcore\\7.3.1\\swashbuckle.aspnetcore.7.3.1.nupkg.sha512",
+    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\7.3.1\\swashbuckle.aspnetcore.swagger.7.3.1.nupkg.sha512",
+    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\7.3.1\\swashbuckle.aspnetcore.swaggergen.7.3.1.nupkg.sha512",
+    "C:\\Users\\y.elkharmoudi.cons\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\7.3.1\\swashbuckle.aspnetcore.swaggerui.7.3.1.nupkg.sha512"
   ],
   "logs": []
 }
