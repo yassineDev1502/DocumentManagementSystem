@@ -1,5 +1,5 @@
 using Azure.Storage.Blobs;
-
+using Azure.Storage.Blobs.Models;
 namespace DocumentManagement.API.Services;
 
 public class BlobStorageService
@@ -24,4 +24,37 @@ public class BlobStorageService
         _containerClient =
             blobServiceClient.GetBlobContainerClient(containerName);
     }
+
+    public async Task<bool> ContainerExistsAsync()
+    {
+        var response = await _containerClient.ExistsAsync();
+
+        return response.Value;
+    }
+    
+
+
+    public async Task<string> UploadAsync(
+    Stream stream,
+    string fileName,
+    string contentType,
+    CancellationToken cancellationToken = default)
+{
+    var blobName = $"{Guid.NewGuid()}{Path.GetExtension(fileName)}";
+
+    var blobClient = _containerClient.GetBlobClient(blobName);
+
+    await blobClient.UploadAsync(
+        stream,
+        new BlobUploadOptions
+        {
+            HttpHeaders = new BlobHttpHeaders
+            {
+                ContentType = contentType
+            }
+        },
+        cancellationToken);
+
+    return blobName;
+}
 }

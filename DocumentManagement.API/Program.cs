@@ -1,3 +1,4 @@
+﻿using DocumentManagement.API.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -5,6 +6,9 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+// Register Azure Blob Storage service
+builder.Services.AddSingleton<BlobStorageService>();
 
 var app = builder.Build();
 
